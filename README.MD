@@ -63,3 +63,8 @@ Day 11: Final review
 
 All demonstration data is synthetic.
 No confidential information or real client records are used.
+
+## Application Screenshot
+
+![CaseFlow365](screenshots/day01-request-form.png)
+
