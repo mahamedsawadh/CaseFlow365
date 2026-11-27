@@ -66,3 +66,62 @@ button:hover {
   margin-top: 16px;
   font-weight: bold;
 }
+
+
+/* Day 2 Dashboard */
+
+section + section {
+  margin-top: 24px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.stats div {
+  background: #eef4fc;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stats strong {
+  display: block;
+  font-size: 26px;
+  color: #155ca1;
+}
+
+.stats span {
+  display: block;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #eef4fc;
+}
+
+@media (max-width: 600px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}

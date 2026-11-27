@@ -68,3 +68,30 @@ No confidential information or real client records are used.
 
 ![CaseFlow365](screenshots/day01-request-form.png)
 
+## Day 2 — Interactive Dashboard
+
+New functionality:
+- JavaScript array for storing requests temporarily
+- Automatic request ID generation
+- Interactive request table
+- Priority filtering
+- Dynamic dashboard statistics
+- Input validation
+- Safe text rendering
+
+Limitations:
+- Requests disappear when the page is refreshed
+- No Dataverse integration yet
+- No authentication or authorization
+
+Testing:
+- Valid submission
+- Missing required fields
+- Priority filtering
+- Statistics verification
+- Browser refresh
+- HTML injection displayed as text
+
+### Day 2 Dashboard
+
+![CaseFlow365 Dashboard](screenshots/day02-dashboard.png)

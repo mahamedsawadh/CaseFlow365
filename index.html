@@ -57,6 +57,50 @@
 
       <p id="message" role="status"></p>
     </section>
+    
+<section aria-labelledby="dashboard-title">
+  <h2 id="dashboard-title">Service Request Dashboard</h2>
+
+  <div class="stats">
+    <div>
+      <strong id="totalRequests">0</strong>
+      <span>Total Requests</span>
+    </div>
+
+    <div>
+      <strong id="highPriority">0</strong>
+      <span>High Priority</span>
+    </div>
+
+    <div>
+      <strong id="newRequests">0</strong>
+      <span>New Requests</span>
+    </div>
+  </div>
+
+  <label for="priorityFilter">Filter by Priority</label>
+
+  <select id="priorityFilter">
+    <option value="All">All Priorities</option>
+    <option value="High">High</option>
+    <option value="Medium">Medium</option>
+    <option value="Low">Low</option>
+  </select>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Request ID</th>
+          <th>Subject</th>
+          <th>Priority</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="requestTable"></tbody>
+    </table>
+  </div>
+</section>
   </main>
 </body>
 </html>
