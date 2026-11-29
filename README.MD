@@ -149,3 +149,204 @@ separate and is not yet integrated with Dataverse.
 
 All data is synthetic. No confidential records
 are used.
+
+
+## Day 4 — JavaScript Application Customization
+
+### Development objective
+
+Add custom JavaScript behaviour to the CaseFlow365
+model-driven application.
+
+### Source code
+
+[scripts/caseflow-form.js](scripts/caseflow-form.js)
+
+### Technical documentation
+
+[Day 4 Client-Side Scripting](docs/day04-client-scripting.md)
+
+### JavaScript concepts
+
+- JavaScript web resources
+- Event-driven programming
+- OnLoad and OnChange event handlers
+- Execution context
+- Form context
+- Dataverse logical column names
+- Form notifications
+- Client Application Programming Interface (Client API)
+
+### Intended application behaviour
+
+- Display a notification for High-priority requests
+- Clear the notification for Medium and Low priorities
+- Respond when the form loads or Priority changes
+
+### Implementation status
+
+JavaScript source code created.
+Live functionality is pending final testing.
+
+### Limitations
+
+- The script provides client-side feedback only.
+- No automated email or escalation is implemented.
+- No server-side enforcement is implemented.
+```
+
+After testing succeeds, change the implementation status to reflect the actual verified results and add the screenshot links.
+
+Save with `Ctrl + S`.
+
+## Step 7 — Preview your documentation
+
+Before uploading to GitHub:
+
+1. Open `README.MD` in Visual Studio Code.
+2. Press `Ctrl + Shift + V` to open the rendered Markdown preview.
+3. Verify the Day 4 heading appears.
+4. Click the link to `day04-client-scripting.md`.
+5. Confirm the document contains your technical explanation.
+6. Verify the JavaScript source link points to `scripts/caseflow-form.js`.
+
+This is the same method we used to troubleshoot your Day 3 architecture documentation.
+
+---
+
+# Step 8 — Publish your Day 4 work to GitHub
+
+## 8.1 Open the Visual Studio Code terminal
+
+Select **Terminal → New Terminal**.
+
+You should see a path similar to:
+
+```powershell
+PS C:\Users\Thinkpad X1 Carbon\OneDrive\Documents\CaseFlow365>
+```
+
+## 8.2 Check the Git status
+
+Run:
+
+```powershell
+git status
+```
+
+You should see your modified README and new files.
+
+For example:
+
+```text
+Changes not staged for commit:
+    modified: README.MD
+
+Untracked files:
+    docs/day04-client-scripting.md
+    scripts/caseflow-form.js
+```
+
+## 8.3 Stage your files
+
+Run:
+
+```powershell
+git add README.MD docs/day04-client-scripting.md scripts/caseflow-form.js
+```
+
+If you've captured and reviewed the two Day 4 screenshots, stage those too:
+
+```powershell
+git add screenshots/day04-high-priority-warning.png screenshots/day04-warning-cleared.png
+```
+
+Only run the screenshot command if both files actually exist.
+
+### What does Git add do?
+
+`git add` places file changes into the **Git staging area**.
+
+The staging area is a temporary preparation area for changes that will be included in the next Git commit.
+
+It does not upload anything to GitHub.
+
+## 8.4 Verify staged changes
+
+Run:
+
+```powershell
+git diff --cached --stat
+```
+
+This displays a summary of changes you are about to commit.
+
+Then run:
+
+```powershell
+git status
+```
+
+You should see your Day 4 files under **Changes to be committed**.
+
+## 8.5 Create your Git commit
+
+Run:
+
+```powershell
+git commit -m "Day 4 - Add Power Apps JavaScript customization"
+```
+
+This records a snapshot of the staged work in your local Git repository.
+
+## 8.6 Upload to GitHub
+
+Run:
+
+```powershell
+git push origin main
+```
+
+### What is a Git push?
+
+A *Git push* transfers your local commits to a remote repository.
+
+In our project:
+
+- **Local repository:** CaseFlow365 on your laptop.
+- **Remote repository:** CaseFlow365 on GitHub.
+- **Branch:** `main`.
+
+## 8.7 Verify GitHub
+
+Open your CaseFlow365 GitHub repository and confirm:
+
+- `scripts/caseflow-form.js` is visible and contains your JavaScript.
+- `docs/day04-client-scripting.md` displays the technical document.
+- The Day 4 README section is displayed.
+- Any included screenshots render properly.
+
+Run one final terminal command:
+
+```powershell
+git status
+```
+
+Expected result:
+
+```text
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+```
+### Day 4 — JavaScript Notification Screenshots
+
+#### High-priority warning
+![High Priority Warning](screenshots/day04-high-priority-warning.png)
+
+#### Warning cleared
+![Warning Cleared](screenshots/day04-warning-cleared.png)
+---
+
+
