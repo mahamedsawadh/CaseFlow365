@@ -349,4 +349,77 @@ nothing to commit, working tree clean
 ![Warning Cleared](screenshots/day04-warning-cleared.png)
 ---
 
+## Day 5 — Automated Workflow Development and Dataverse Integration
+
+### Overview
+
+Developed and implemented a Microsoft Power Automate cloud workflow that automatically evaluates newly created service requests, applies priority-based processing logic, and generates persistent processing records in Microsoft Dataverse.
+
+The implementation extends CaseFlow365's application functionality through event-driven automation, conditional processing, and relational data integration.
+
+### Key Features
+
+- **Automated Request Processing:** Detects newly created Service Request records using a Microsoft Dataverse trigger.
+- **Priority-Based Classification:** Evaluates request priority and directs execution through the appropriate conditional branch.
+- **Persistent Automation Logging:** Creates a corresponding record in the CaseFlow Automation Log table.
+- **Relational Data Integration:** Associates each automation log with its originating Service Request through a Dataverse lookup relationship.
+- **Dynamic Data Mapping:** Uses trigger outputs and expressions to populate log information automatically.
+- **Processing History:** Provides a dedicated Automation Processing History view for reviewing workflow outcomes and associated requests.
+- **Execution Monitoring:** Supports workflow validation and troubleshooting through Power Automate run history.
+
+### Technical Implementation
+
+**Platform:** Microsoft Power Automate and Microsoft Dataverse  
+**Flow:** CaseFlow365 - Evaluate New Service Request  
+**Trigger:** When a row is added, modified or deleted  
+**Change type:** Added  
+**Source table:** Service Requests  
+**Destination table:** CaseFlow Automation Logs
+
+The workflow evaluates the configured Priority choice value and executes one of two processing paths:
+
+- **High Priority:** Generates a High-priority processing record.
+- **Standard Priority:** Generates a Standard-priority processing record.
+
+Both paths create persistent records associated with the original service request.
+
+### Testing and Validation
+
+The workflow was validated using synthetic service requests representing both High- and Low-priority scenarios.
+
+| Test Scenario | Result |
+|---|---|
+| Dataverse trigger execution | Passed |
+| High-priority conditional processing | Passed |
+| Standard-priority conditional processing | Passed |
+| Automation Log record creation | Passed |
+| Source Request lookup relationship | Passed |
+
+Both processing branches executed successfully, and the resulting Dataverse records were verified against their originating service requests.
+
+### Technical Documentation
+
+[Day 5 — Power Automate and Dataverse Integration](docs/day05-power-automate.md)
+
+### Implementation Evidence
+
+**Workflow Architecture**
+
+![Power Automate Workflow](screenshots/day05-flow-design.png)
+
+**High-Priority Processing**
+
+![High Priority Workflow Execution](screenshots/day05-high-priority-run.png)
+
+**Standard-Priority Processing**
+
+![Standard Priority Workflow Execution](screenshots/day05-standard-priority-run.png)
+
+**Automation Processing History**
+
+![Automation Processing History](screenshots/day05-automation-history.png)
+
+### Technologies and Competencies
+
+Microsoft Power Automate · Microsoft Dataverse · Microsoft Power Apps · Cloud Workflow Automation · Conditional Logic · Dynamic Content · Data Integration · Lookup Relationships · Workflow Testing · Application Lifecycle Management (ALM)
 
