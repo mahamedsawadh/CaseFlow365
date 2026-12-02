@@ -1,0 +1,21 @@
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Visual Studio Code local settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

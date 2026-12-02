@@ -423,3 +423,79 @@ Both processing branches executed successfully, and the resulting Dataverse reco
 
 Microsoft Power Automate · Microsoft Dataverse · Microsoft Power Apps · Cloud Workflow Automation · Conditional Logic · Dynamic Content · Data Integration · Lookup Relationships · Workflow Testing · Application Lifecycle Management (ALM)
 
+## Day 6 — Python API Development and Integration Testing
+
+### Overview
+
+Developed a Python-based API implementation supporting client-server communication, service request retrieval, record creation, validation, and automated testing.
+
+The implementation includes a local REST-style API, reusable Python client components, and a Microsoft Dataverse Web API client validated through mock-based unit testing.
+
+### Key Features
+
+- **Local API Server:** Supports HTTP GET and POST operations for service request management.
+- **JSON Data Exchange:** Uses structured JSON request and response bodies.
+- **Request Validation:** Rejects invalid priorities, missing required information, and malformed input.
+- **HTTP Error Handling:** Returns and processes appropriate error responses.
+- **Reusable Python Client:** Encapsulates API operations in a maintainable class structure.
+- **Automated Testing:** Verifies record creation, data integrity, and client behaviour.
+- **Dataverse Web API Integration Design:** Constructs authenticated request configurations using verified Dataverse table metadata.
+- **Mock Testing:** Validates API endpoint construction, OData parameters, authentication headers, and error handling without live Dataverse access.
+
+### Technical Implementation
+
+**Programming Language:** Python 3.11  
+**HTTP Client:** Python Requests  
+**Local Server:** Python `http.server`  
+**Testing Framework:** Python `unittest.mock`  
+**Data Format:** JavaScript Object Notation (JSON)  
+**Dataverse Entity Set:** `cf_servicerequests`
+
+### Test Results
+
+| Test Scenario | Result |
+|---|---|
+| HTTP GET request | Passed — 200 |
+| HTTP POST request | Passed — 201 |
+| New record verification | Passed |
+| Invalid Priority validation | Passed — 400 |
+| Unknown endpoint handling | Passed — 404 |
+| Reusable client assertions | Passed |
+| Dataverse configuration validation | Passed — 3/3 |
+| Dataverse mock verification | Passed — 4/4 |
+
+### Implementation Scope
+
+The local Python API and reusable client were executed and tested successfully.
+
+The Microsoft Dataverse Web API client was validated through mock-based testing. Live authenticated Dataverse connectivity was not tested.
+
+### Source Code
+
+[Python API Implementation](python_api/)
+
+### Technical Documentation
+
+[Day 6 — Python API Development and Dataverse Client Testing](docs/day06-python-api.md)
+
+### Implementation Evidence
+
+**Local API Response**
+
+![Day 6 API GET](screenshots/day06-api-get.png)
+
+**HTTP POST Record Creation**
+
+![Day 6 API POST](screenshots/day06-api-post.png)
+
+**Input Validation and Error Handling**
+
+![Day 6 Validation](screenshots/day06-api-validation.png)
+
+**Dataverse Mock Tests**
+
+![Day 6 Mock Testing](screenshots/day06-dataverse-mock-tests.png)
+
+### Technologies and Competencies
+
+Python · HTTP · REST APIs · JSON · Python Requests · Object-Oriented Programming (OOP) · Input Validation · Exception Handling · Microsoft Dataverse Web API · Open Data Protocol (OData) · Unit Testing · Mocking · Git · GitHub
